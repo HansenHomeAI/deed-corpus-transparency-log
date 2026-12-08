@@ -139,7 +139,7 @@ jobs:
       - name: Checkout the exact private product commit with a read-only deploy key
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
         with:
-          repository: HansenHomeAI/Autodesk-automation
+          repository: ${{ github.repository_owner }}/Autodesk-automation
           ref: ${{ inputs.product_code_tip }}
           ssh-key: ${{ secrets.DEED_PRODUCT_READONLY_DEPLOY_KEY }}
           path: private-product
